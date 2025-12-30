@@ -1,0 +1,13 @@
+{
+    "web": {
+      "client_id": "790965759573-6q763162l2ck60ccj8nh1vnn6j46ls0f.apps.googleusercontent.com",
+      "project_id": "myfirsttestcalendar",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_secret": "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",
+      "redirect_uris": [
+        "http://localhost/testapiacalendar/oauth2callback.php"
+      ]
+    }
+  }

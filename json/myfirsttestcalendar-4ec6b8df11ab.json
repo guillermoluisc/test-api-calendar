@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "myfirsttestcalendar",
+  "private_key_id": "4ec6b8df11abba4f53d9830d57b65344cdd7f130",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCukubOPfVNoojT\nHG/Znzw7vIhNMJA4zgtWkTBAidzHyLv0ADNLQ01/DnrurobanwYtCGwsmCiBkBmH\nBrtNfZbnNccLc5mzCQdXTS0UDWfdk0l67GNyX+QjK5XOiBNQKjQw8xk+ZZ/JrTMz\nSIJQhmGj1Av5ltkqtvZ7JXtiXD8wzwca1bCLilybOXGxOeeVwbCNtBXS0dwAwBqU\nXXJM0t3xVpNWbiEi1HQbdS8wxyX+EIZaPXj7KMZTDHD54Uk6MBXPHud/bbdt99jD\nNLrZNnLFamz6yXkhliyaMHihMVtvyn8vjtfEydwW3EphGOiIYjLQ7766pZqu4/cf\nB6RoxNZnAgMBAAECggEAAbgtsMtYbq7SpS2rBlw0piv5tbTsPrr8zpn4fTI+a/NU\nspcL6kpb6Yv1dwNeDaoyT+A83IWVJI2MStGsp5s8kMNtVfYKBgLpQRlf/8oQA1Uv\njJfmdNpv706/F30sn4YC5JaIYZ5zn/NmRTOKIQvpy0jL42XydqK9s8HPQM1CzBLB\nxsZ5+PkUVlTbJbGFduxL3J95mUl+YbyYwWWM8csy0euJNwXWWkJmHpcSAQZXpnLG\nkXdJMELIQE3vR3A3K/Nvkf/+f8H2kEjCAX01XZl4m028PT2oOy9gTCyhLo+2izoH\nZDKf8A68kV+wpya/aNBKW/q+9SCceRb0I/POCMIT7QKBgQDbr6gpkfcl3vcTTH1b\nC3E1l7tTaidK1sfnHmrqdn/igxyqPpw6QLvsrygkPnFktMBAjSAktAtnZ4QzRhdk\n0WAius3DbtdfM1jX7avv+pWotIhQUusHAPbcG/b42Zt0gr3SUnszbpSZCIrDWfTW\ntKCP5BFMeukv9re8Iz2Vuv83qwKBgQDLbkARmpIZbET0e97KoQPTPAjuhl++FfM/\nKa4ud64nNPnOskWOzSzNn8hYcU4mgBKYl9SxD81BJCvNUaJjQLbB7WznFo0YelhL\nfmXAb6WqOslO1YSg/OLwsjT+z8Hhy090QmZHELxAby7QqJfZr2OTWePTRBI9OuD8\nKTiDczrwNQKBgEtTLF6sjMhwbdkxJd48yyFsGC/euwA/KqXFWTVxUiIRgJejBiA3\nJ/hcim/69RhpnW3Etdu/3BUlej+2bbkEzWi7EmhLLg+XZIQNGyIakowY8pBQDgQF\nwZ7w+7qRqmrFlV5zJ4kYBl1+f03CH2Aq6M7NjVzi2+e1OYSJtMkNKAsnAoGAXwsM\nfe0Ek0IlWUBCT9M4cUlcNuyq8Klas0jq6yTZRdIXYD2kB9rOMueS99dAFvbBOW++\nXFcwo12d5VhdkRecCzC9L542n5gRhnvwWB8RfF3ozZ8uTvS3ppLr9ZzlTXPqlDut\ng0hLW6NWcQBDqd2qnR5jNcJY7yiCEu3DTI7am30CgYEAquvC+TIZ9bpXHOq92aGI\nZr1hCjXbUDqFf1EbnxvIV0yXqcxyTg+wpYs+CR6k0Eq2me3E18Gclhgpz2Yu6mC9\n/VlTtlOCKws5KRVrXHInxtpjMxXeHox8N7+e2bIclR1zeA+PEqBuODdXvQ5FIwKs\nWzoWnQoYgV/PqjN5jzY21aY=\n-----END PRIVATE KEY-----\n",
+  "client_email": "guillermocasanova@myfirsttestcalendar.iam.gserviceaccount.com",
+  "client_id": "107646404235231333607",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/guillermocasanova%40myfirsttestcalendar.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

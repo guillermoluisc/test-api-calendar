@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "myfirsttestcalendar",
+  "private_key_id": "642be14cb5265d9d7957abb7ef59e341b1913b3a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCWYcJO1wDAJLAw\nLGnIugMRvrxYOXGCrwuNIpDfXzADR98VmXOQk4u72ys7FiK4X/i2jGzNlbFx4nPe\nOVm+8ftexyLdH5/PmSaw80OBiy+ZR66MNIB6i+VeoMmBZvWC1gGU7xBeIvGjSoXL\nLb/TOgSfCvkjJpboNkAXGPzm80wynV1XlPv/eHdahoha8XULjxfpLpo1QYjlWeNm\nCzWJo/qQ9nHhG8IOOZdA4W0qozAyyG0pj/7gBVEWxqdVj+179twLdwlnBdVcM7/0\nWfKZl1sYn2puQxPx+4nenlby9IdrOdEvW++1RbHwCYTePwcuLLTNCsVkCc2cF8ts\n+F8WBERZAgMBAAECggEACJa2wUf4TAEMawPuWr9882OAYE2PlRYoQ7xIp+lI1bci\nH5qvBf/XSDhhRLOj8gHRM6PbhvZYtxdm5LdDz+sEH0qiTBzFRNcLZanPHjPz2P5G\nEs3g1J7uz7PBLnnR5dIRLw9kUOwP/vJ/p7YKMacromW/CunmTobirC8KKqqUnINX\n6s9Lc5bsvGIY9xkUTeJ+QM02TbIzB7HNtp5pl/TC6LAqD6GUgHte5NWv7d5qquWa\nNRDdy1g/aN+gaB9ShH2civzQ1s4KRUTfWpSE/aLpCTXNk3sHkk0Ebfw4ZpyvA/p6\nTpWnkF5uWaJKEPp0g2b2++heqTv7Hyib6qWf0LCAAQKBgQDE/z01gQ6IdSLwgzDg\nsrNPzhF9ViR8cBbsDclgunKU+POYgJrsqGZQMDM7ISRJXfgU8YHvZcZbPHhhvMhj\nE8yIWkCZbthPCEv1WXkk6fNghU94nU4OgkG4uydZbdJzR96Sh+COISkOL+B+gqqd\nkanUnwUEu3HothswJuazxZhUWQKBgQDDbEyteCoH1sOYTuRj/qkGDQ+hxJxH5mWu\nv92v/OyrdkmniA9KNgbAuYGeVe/aOa1R0AWoUw2YsP47N9CX5LPdmkaooDshScX2\nRywRCzox93Pdwd5ykjmHETo60BZooNOH5nnMRan2KU6YBPTzpBH/pl9PbLRSY185\n3NdvGw1wAQKBgCt4n4s1BX37S1CDwr9y77rGoHlmDvseyRAiIrQjsLFLFoYqqwVa\nS+maGVQNBjLid6I3gRLRBKqRd4cp35Ztgg78y5CQM0+NZyWnLuKEdd5wzI6zN8xf\n1hzrv80uPOiPjYAMV/NFQggNbJ6+OuQ2hqGSzcqzinlt5iYED5jQG8NRAoGBAKJ2\n4rhEcgzaSvnQfKd1C2fwa9J89cAAlwBUmiS5DLjvOgSBZNS5XZvTnSLZJvIxiRm+\n6zUo9uC+JF1u5YehprbQj3WY4A+omV9JhCUXRGZN5pGxnxF450KW2+YRINATBEiz\nHwbn04jGhoRzeoEjIaN72Tjakn78BirAoonH38ABAoGBAIFKmSbVhIrMuCKr1JLc\nhNNlhImXWTxSIfU7YXG3Gney6Y7NI9OWSN7y9iTn8JYaf6qbnOmekAPh6Z1YkcDF\nrlusrltclrgZoxvpWbSXZkA1ryJxA+6PQUC//eELFVhzOKjGqfSBpSTSq6R9XRix\ngePh+j/QWvm+Iatnl2kdxMR0\n-----END PRIVATE KEY-----\n",
+  "client_email": "test-calendar@myfirsttestcalendar.iam.gserviceaccount.com",
+  "client_id": "100567991501070874849",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/test-calendar%40myfirsttestcalendar.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
